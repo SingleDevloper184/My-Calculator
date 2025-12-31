@@ -15,36 +15,35 @@
     <table class="border-separate border border-gray-400 border-spacing-5">
         <tr>
             <th class="border border-gray-500 p-[5px]">Number</th>
-            <th class="border border-gray-500 p-[5px]">FirstNumber</th>
-            <th class="border border-gray-500 p-[5px]">SecondNumber</th>
+            <th class="border border-gray-500 p-[5px]">First Number</th>
+            <th class="border border-gray-500 p-[5px]">Second Number</th>
             <th class="border border-gray-500 p-[5px]">Operation</th>
-            <th class="border border-gray-500 p-[5px]">Result</th>
+            <th class="border border-gray-500 p-[5px]" >Result</th>
+            <th class="border border-gray-500 p-[5px]">Do</th>
         </tr>
         <tr>
             <td class="border border-gray-300 p-[5px]">1</td>
-            <td class="border border-gray-300 p-[5px]"><input type="text" maxlength="2"></td>
-            <td class="border border-gray-300 p-[5px]"><input type="text" maxlength="2"></td>
+            <td class="border border-gray-300 p-[5px]"><input type="text" maxlength="2" id="FirstNumber"></td>
+            <td class="border border-gray-300 p-[5px]"><input type="text" maxlength="2" id="SecondNumber"></td>
             <td class="border border-gray-300 p-[5px]">
-                <select class="w-[100px]">
-                    <option>1</option>
-                    <option>1</option>
-                    <option>1</option>
-                    <option>1</option>
+                <select class="w-[100px]" id="select">
+                    <option id="plus">+</option>
+                    <option id="min">-</option>
+                    <option id="mul" >*</option>
+                    <option id="div">/</option>
 
             </select></td>
-            <td class="border border-gray-300 p-[5px]"><h5>5</h5></td>
+            <td class="border border-gray-300 p-[5px]"><h5 id="Result"></h5></td>
+
+            <td class="border border-gray-300 p-[5px] hover:bg-gray-500 duration-700 ease-in-out hover:text-white duration-800 ease-in-out">
+                <button  id="btn" >Result</button></td>
+
+
         </tr>
     </table>
 </div>
-
-
-
-
-
    </div>
 </div>
-
-
 
 </body>
 <script src="index.js"></script>
